@@ -1,6 +1,8 @@
-package djaguite.collections.tree;
+package djaguite.collections.queue;
 
-public class PriorityQueue<T> extends ArrayHeap<PriorityQueueNode<T>>{
+import djaguite.collections.heap.ArrayHeap;
+
+public class PriorityQueue<T> extends ArrayHeap<PriorityQueueNode<T>> {
     public PriorityQueue(){
         super();
     }

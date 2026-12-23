@@ -1,4 +1,4 @@
-package djaguite.collections.tree;
+package djaguite.collections.queue;
 
 public class PriorityQueueNode<T> implements Comparable<PriorityQueueNode<T>> {
     public static int nextorder = 0;
