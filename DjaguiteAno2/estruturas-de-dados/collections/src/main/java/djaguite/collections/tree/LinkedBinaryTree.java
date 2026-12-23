@@ -1,8 +1,7 @@
 package djaguite.collections.tree;
-import java.util.NoSuchElementException;
 import java.util.Stack;
-
 import djaguite.collections.common.Iterator;
+import djaguite.collections.exceptions.*;
 import djaguite.collections.queue.LinkedQueue;
 
 public class LinkedBinaryTree<T> implements BinaryTreeADT<T>{
@@ -103,7 +102,7 @@ public class LinkedBinaryTree<T> implements BinaryTreeADT<T>{
        }
 
          @Override
-        public T next() {
+        public T next() throws NoSuchElementException {
             if(!hasNext()){
                 throw new NoSuchElementException("Não há mais elementos");
             }
@@ -133,7 +132,7 @@ public class LinkedBinaryTree<T> implements BinaryTreeADT<T>{
             return !stack.isEmpty();
         }
         @Override
-        public T next() {
+        public T next() throws NoSuchElementException {
            if(!hasNext()){
                 throw new NoSuchElementException("Não há mais elementos na arvore");
            }
@@ -180,7 +179,7 @@ public class LinkedBinaryTree<T> implements BinaryTreeADT<T>{
             return !stack2.isEmpty();
         }
         @Override
-        public T next() {
+        public T next() throws NoSuchElementException {
            if(!hasNext()){
                 throw new NoSuchElementException("Não há mais elementos na arvore");
            }
@@ -212,7 +211,7 @@ public class LinkedBinaryTree<T> implements BinaryTreeADT<T>{
       }
 
       @Override
-      public T next() {
+      public T next() throws NoSuchElementException {
         if (!hasNext()) {
             throw new NoSuchElementException();
         }
