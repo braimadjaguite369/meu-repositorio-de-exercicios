@@ -1,7 +1,7 @@
 /**
  * ElementNotFoundException
  */
-package djaguite.collections.tree;
+package djaguite.collections.exceptions;
 
  public class ElementNotFoundException extends RuntimeException {
     /**
