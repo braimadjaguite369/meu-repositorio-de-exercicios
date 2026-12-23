@@ -1,4 +1,6 @@
-package djaguite.collections.tree;
+package djaguite.collections.heap;
+
+import djaguite.collections.tree.ArrayBinaryTree;
 
 public class ArrayHeap<T> extends ArrayBinaryTree<T> implements HeapADT<T> {
 

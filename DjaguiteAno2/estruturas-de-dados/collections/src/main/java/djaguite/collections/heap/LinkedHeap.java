@@ -1,6 +1,8 @@
-package djaguite.collections.tree;
+package djaguite.collections.heap;
 
-public class LinkedHeap<T> extends  LinkedBinaryTree<T> implements HeapADT<T> {
+import djaguite.collections.tree.LinkedBinaryTree;
+
+public class LinkedHeap<T> extends LinkedBinaryTree<T> implements HeapADT<T> {
     private HeapNode<T> lastNode;
     @Override
     public void addElement(T element) {

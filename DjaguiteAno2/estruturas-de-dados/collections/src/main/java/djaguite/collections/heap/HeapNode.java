@@ -1,6 +1,8 @@
-package djaguite.collections.tree;
+package djaguite.collections.heap;
 
-public class HeapNode<T> extends BinaryTreeNode<T>{
+import djaguite.collections.tree.BinaryTreeNode;
+
+public class HeapNode<T> extends BinaryTreeNode<T> {
     HeapNode<T> parent;
     public BinaryTreeNode<T> getParent() {
         return parent;

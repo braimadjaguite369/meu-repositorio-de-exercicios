@@ -1,4 +1,6 @@
-package djaguite.collections.tree;
+package djaguite.collections.heap;
+
+import djaguite.collections.tree.BinaryTreeADT;
 
 public interface HeapADT<T> extends BinaryTreeADT<T> {
      /** 
